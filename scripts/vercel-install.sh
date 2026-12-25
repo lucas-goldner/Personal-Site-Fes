@@ -6,7 +6,9 @@
 set -euo pipefail
 
 DART_CHANNEL="${DART_CHANNEL:-stable}"
-DART_VERSION="${DART_VERSION:-latest}"
+# Pinned: build_web_compilers in pubspec.lock does not support Dart 3.14 yet, so
+# "latest" fails to resolve.
+DART_VERSION="${DART_VERSION:-3.13.7}"
 DART_ROOT="$PWD/.vercel_dart"
 
 # The SDK ships as a .zip only, and the build image is not guaranteed to have
