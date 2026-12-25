@@ -788,6 +788,47 @@ const portfolioItems = <PortfolioItem>[
     meta: L.same('Medium'),
   ),
   PortfolioItem(
+    id: 126,
+    title: 'Flutter × AIで3Dゲーム開発！Flutter Sceneで約2週間でリリース可能なアプリを作る方法',
+    category: 'Talk',
+    link: 'https://df26.gdgs.jp/tokyo/sessions/development-of-flutter-android/',
+    image: 'projectImg/talk126.webp',
+    meta: L.same('DevFest Tokyo 2026'),
+  ),
+  PortfolioItem(
+    id: 127,
+    title: 'はじめての Flutter ― 1つのコードで、すべての画面を描く',
+    category: 'Talk',
+    link:
+        'https://gdg.community.dev/events/details/google-gdg-greater-kwansai-presents-flutterwoxue-nde-aitoyi-xu-niapuriwozuo-tsutemiyou/',
+    image: 'projectImg/talk127.webp',
+    meta: L.same('GDG Greater Kwansai · Flutter × AI'),
+  ),
+  PortfolioItem(
+    id: 128,
+    title: 'DevFest GDGoC Japan Hackathon 2026',
+    category: 'Talk',
+    link: 'https://gdsc-jp.connpass.com/event/409195/',
+    image: 'projectImg/talk128.webp',
+    meta: L('Judge · Tokyo Regional Day', '審査員 · 東京 Regional Day'),
+  ),
+  PortfolioItem(
+    id: 129,
+    title: '「それ、Flutterで作れるの？」― Fragment Shaderで魅せるUIを実現する',
+    category: 'Talk',
+    link: 'https://www.youtube.com/watch?v=uTVXLzmyVY8',
+    image: 'projectImg/talk129.webp',
+    meta: L('FlutterKaigi 2026 · Recording', 'FlutterKaigi 2026 · 録画'),
+  ),
+  PortfolioItem(
+    id: 130,
+    title: 'Flutterは3Dゲームを作れるのか？ Flutter Scene × AIで挑戦',
+    category: 'Talk',
+    link: 'https://df26.gdgs.jp/kansai/sessions/lucas-goldner/',
+    image: 'projectImg/talk130.webp',
+    meta: L.same('DevFest Kansai 2026'),
+  ),
+  PortfolioItem(
     id: 100,
     title:
         'Technology Didn’t Change My Life. People Did. — How Flutter '
