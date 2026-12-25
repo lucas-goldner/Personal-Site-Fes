@@ -566,20 +566,19 @@ class _PortfolioState extends State<Portfolio> {
                 TiltBox(
                   children: [
                     div(classes: 'overlay', [
-                      a(
-                        href: item.link,
-                        target: Target.blank,
-                        attributes: const {'rel': 'noopener noreferrer'},
-                        classes: 'title whiteColor',
-                        [.text(item.title)],
-                      ),
-                      if (item.playLink case final playLink?)
+                      if (item.playLink case final playLink?) ...[
+                        // On both stores the name is only a heading, so each
+                        // store gets a link of its own.
+                        span(classes: 'title whiteColor', [.text(item.title)]),
+                        _storeLink(item, 'App Store', item.link),
+                        _storeLink(item, 'Google Play', playLink),
+                      ] else
                         a(
-                          href: playLink,
+                          href: item.link,
                           target: Target.blank,
-                          attributes: {'rel': 'noopener noreferrer', 'aria-label': '${item.title} – Google Play'},
-                          classes: 'store_link whiteColor',
-                          [.text('Google Play')],
+                          attributes: const {'rel': 'noopener noreferrer'},
+                          classes: 'title whiteColor',
+                          [.text(item.title)],
                         ),
                     ]),
                   ],
@@ -590,6 +589,15 @@ class _PortfolioState extends State<Portfolio> {
         ),
     ];
   }
+
+  /// One of the two store links on a tile for an app that is on both stores.
+  Component _storeLink(PortfolioItem item, String store, String href) => a(
+    href: href,
+    target: Target.blank,
+    attributes: {'rel': 'noopener noreferrer', 'aria-label': '${item.title} – $store'},
+    classes: 'store_link whiteColor',
+    [.text(store)],
+  );
 
   /// The arrows and the page counter, or nothing when the filter fits a page.
   Component _nav(SiteMetrics metrics, Lang lang) {

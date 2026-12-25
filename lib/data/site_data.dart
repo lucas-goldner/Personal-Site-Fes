@@ -536,6 +536,22 @@ const portfolioItems = <PortfolioItem>[
     meta: L.same('Jaspr \u00b7 Dart'),
   ),
   PortfolioItem(
+    id: 15,
+    title: 'Japanana Website',
+    category: 'Website',
+    link: 'https://japanana.app',
+    image: 'projectImg/japananaPage.webp',
+    meta: L.same('japanana.app'),
+  ),
+  PortfolioItem(
+    id: 16,
+    title: 'Pushup Bro Website',
+    category: 'Website',
+    link: 'https://pushupbro.app',
+    image: 'projectImg/pushupBroPage.webp',
+    meta: L.same('pushupbro.app'),
+  ),
+  PortfolioItem(
     id: 11,
     title: 'FlowUs Website',
     category: 'Website',
