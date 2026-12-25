@@ -388,7 +388,7 @@ class CounterData {
 abstract final class Stats {
   /// Counted by hand: more apps have shipped than are listed in the grid,
   /// which only carries the ones still worth linking to.
-  static const appsShipped = 12;
+  static const appsShipped = 13;
 
   /// Counted from the grid, so the figures cannot drift away from the tiles
   /// sitting above them as the list of record grows.
@@ -430,6 +430,7 @@ class PortfolioItem {
     required this.title,
     required this.category,
     required this.link,
+    this.playLink,
     this.image,
     this.meta,
   });
@@ -446,6 +447,9 @@ class PortfolioItem {
   final String category;
 
   final String link;
+
+  /// The Google Play listing, for the apps that are on Android as well.
+  final String? playLink;
 
   /// Screenshot for the tile. Articles and talks have none, so those tiles
   /// fall back to the title and [meta] on a plain panel.
@@ -465,11 +469,11 @@ class PortfolioItem {
 /// https://github.com/lucas-goldner/Talks-Articles-Events, which is the list
 /// of record for them.
 ///
-/// The app tiles carry the App Store artwork for each app: four of them taken
-/// from the appiconset in their own repository, and ReadOn's exported from the
-/// Icon Composer document that has no flat version in source.
+/// The app tiles carry the App Store artwork for each app, and ReadOn's
+/// is exported from the Icon Composer document that has no flat version in
+/// source.
 ///
-/// The four flat ones are cut to the shape of the ReadOn icon, using its own
+/// The flat ones are cut to the shape of the ReadOn icon, using its own
 /// alpha channel as the stencil rather than a border-radius, so every tile
 /// carries the same squircle by construction.
 const portfolioItems = <PortfolioItem>[
@@ -486,8 +490,9 @@ const portfolioItems = <PortfolioItem>[
     title: 'Japanana',
     category: 'App',
     link: 'https://apps.apple.com/jp/app/japanana-japanese-grammar/id6476447175',
+    playLink: 'https://play.google.com/store/apps/details?id=com.lucas_goldner.japanana',
     image: 'projectImg/appJapanana.webp',
-    meta: L('iOS \u00b7 Japanese grammar', 'iOS \u00b7 \u65e5\u672c\u8a9e\u6587\u6cd5'),
+    meta: L('iOS & Android \u00b7 Japanese grammar', 'iOS & Android \u00b7 \u65e5\u672c\u8a9e\u6587\u6cd5'),
   ),
   PortfolioItem(
     id: 3,
@@ -510,8 +515,17 @@ const portfolioItems = <PortfolioItem>[
     title: 'Dream Lucid Now!',
     category: 'App',
     link: 'https://apps.apple.com/jp/app/dream-lucid-now-dreams-sleep/id6752128546',
+    playLink: 'https://play.google.com/store/apps/details?id=com.lucas_goldner.lucid_dream_now',
     image: 'projectImg/appDreamLucid.webp',
-    meta: L('iOS \u00b7 Dreams and sleep', 'iOS \u00b7 \u5922\u3068\u7761\u7720'),
+    meta: L('iOS & Android \u00b7 Dreams and sleep', 'iOS & Android \u00b7 \u5922\u3068\u7761\u7720'),
+  ),
+  PortfolioItem(
+    id: 6,
+    title: 'Hinge Hoops',
+    category: 'App',
+    link: 'https://apps.apple.com/jp/app/hinge-hoops-flick-basketball/id6826175173',
+    image: 'projectImg/appHingeHoops.webp',
+    meta: L('iOS \u00b7 Flick basketball', 'iOS \u00b7 フリックバスケットボール'),
   ),
   PortfolioItem(
     id: 10,

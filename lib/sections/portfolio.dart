@@ -573,6 +573,14 @@ class _PortfolioState extends State<Portfolio> {
                         classes: 'title whiteColor',
                         [.text(item.title)],
                       ),
+                      if (item.playLink case final playLink?)
+                        a(
+                          href: playLink,
+                          target: Target.blank,
+                          attributes: {'rel': 'noopener noreferrer', 'aria-label': '${item.title} – Google Play'},
+                          classes: 'store_link whiteColor',
+                          [.text('Google Play')],
+                        ),
                     ]),
                   ],
                 ),

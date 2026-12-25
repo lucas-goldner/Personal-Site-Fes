@@ -2030,6 +2030,15 @@ a.freshColor {
 .portfolio .row .recent-works .portfolio_container .portfolio_item .Tilt:hover > .overlay {
   opacity: 1;
 }
+.portfolio .row .recent-works .portfolio_container .portfolio_item .Tilt .overlay {
+  flex-direction: column;
+  text-align: center;
+}
+.portfolio .row .recent-works .portfolio_container .portfolio_item .Tilt .overlay .store_link {
+  margin-top: 8px;
+  font-size: 12px;
+  text-decoration: underline;
+}
 .portfolio .row .recent-works .portfolio_selector {
   display: flex;
   position: absolute;
